@@ -1,5 +1,5 @@
 # Poway Appraiser (poway.pro)
-> The Poway and San Diego County site of Brian Ward Appraisal (https://www.brianward.com/). Brian Ward is a California Certified Residential Real Estate Appraiser (since 2004, 7,000+ appraisals). Appraisals for estates, trusts, date of death, divorce, bankruptcy, Prop 19 and property tax, family transfers, buying or selling decisions, insurance claims, bail bonds, litigation and USCIS Form I-864. Not for home loans.
+> The Poway site of Brian Ward Appraisal (https://www.brianward.com/). Brian Ward is a California Certified Residential Real Estate Appraiser (since 2004, 7,000+ appraisals). Appraisals for estates, trusts, date of death, divorce, bankruptcy, Prop 19 and property tax, family transfers, buying or selling decisions, insurance claims, bail bonds, litigation and USCIS Form I-864. Not for home loans.
 
 ## Contact
 - Phone: (760) 300-3722
